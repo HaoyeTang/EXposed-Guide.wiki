@@ -1,3 +1,5 @@
-[中文指南]
+# INSTRUCTIONS
 
-[ENGLISH GUIDE]
+## [中文指南](中文指北)
+
+## [ENGLISH GUIDE](ENGLISH-GUIDE)
