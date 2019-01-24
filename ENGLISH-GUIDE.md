@@ -1,6 +1,6 @@
 # The Hitchhiker's Guide to Magisk Taichi
 
-[中文指南](https://github.com/hh2333/EXposed-Guide/)
+[中文指南](中文指北)
 
 **Please read through the documentations carefully. Modding can be risky, proceed with extreme caution. The hardware can be valued where as the data are priceless.**
 
